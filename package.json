@@ -20,7 +20,7 @@
 		"education"
 	],
 	"author": "ARKO GAIN",
-	"license": "ISC",
+	"license": "MIT",
 	"type": "module",
 	"bugs": {
 		"url": "https://github.com/arkogain/js-loops-test-lab/issues"
