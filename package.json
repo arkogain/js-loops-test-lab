@@ -1,0 +1,29 @@
+{
+	"name": "js-loops-test-lab",
+	"version": "1.0.0",
+	"description": "Master JavaScript loops through **12 desi, story-based challenges**! From Raju ki chai tapri to IRCTC tatkal booking, each problem puts you in a real Indian scenario where you need to write the logic using `for`, `while`, `do...while`, `for...of`, and nested loops.",
+	"main": "index.js",
+	"scripts": {
+		"test": "NODE_OPTIONS=--experimental-vm-modules jest",
+		"test:watch": "NODE_OPTIONS=--experimental-vm-modules jest --watchAll",
+		"test:win": "set NODE_OPTIONS=--experimental-vm-modules&& jest",
+		"test:win:watch": "set NODE_OPTIONS=--experimental-vm-modules&& jest --watchAll"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/arkogain/js-loops-test-lab.git"
+	},
+	"keywords": [
+		"javascript",
+		"loops",
+		"lab",
+		"education"
+	],
+	"author": "ARKO GAIN",
+	"license": "ISC",
+	"type": "module",
+	"bugs": {
+		"url": "https://github.com/arkogain/js-loops-test-lab/issues"
+	},
+	"homepage": "https://github.com/arkogain/js-loops-test-lab#readme"
+}
